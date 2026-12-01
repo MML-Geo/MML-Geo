@@ -24,27 +24,12 @@
     }
 
     /* Header */
-
-<header id="home">
-
-  <h1>MML-GEO</h1>
-
-  <p class="subtitle">
-    ANR PRC Project — Mechanics-based Machine Learning
-    for Scale Bridging in Geomechanics
-  </p>
-
-  <nav>
-    <ul>
-      <li><a href="#about">About</a></li>
-      <li><a href="#team">Consortium</a></li>
-      <li><a href="#publications">Publications</a></li>
-      <li><a href="#news">News</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-  </nav>
-
-</header>
+    header {
+      background-color: #0A2540;
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+    }
 
     header h1 {
       margin: 0 0 10px;
@@ -59,7 +44,6 @@
     }
 
     /* Navigation */
-
     nav ul {
       list-style: none;
       padding: 0;
@@ -83,8 +67,14 @@
       background: rgba(255, 255, 255, 0.15);
     }
 
-    /* Main */
+    /* Bannière pleine largeur */
+    .banner {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
 
+    /* Main */
     main {
       max-width: 1200px;
       margin: auto;
@@ -114,7 +104,6 @@
     }
 
     /* Team Grid */
-
     .grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
@@ -146,7 +135,6 @@
     }
 
     /* Footer */
-
     footer {
       background-color: #0A2540;
       color: white;
@@ -156,7 +144,6 @@
     }
 
     /* Mobile */
-
     @media (max-width: 768px) {
       .grid {
         grid-template-columns: 1fr;
@@ -167,7 +154,6 @@
       }
     }
   </style>
-
 </head>
 
 <body>
@@ -189,6 +175,9 @@
       </ul>
     </nav>
   </header>
+
+  <!-- Bannière ANR pleine largeur -->
+  <img src="ANR0.png" alt="Bannière ANR MML-GEO" class="banner">
 
   <main>
 
@@ -228,7 +217,6 @@
     </section>
 
     <section id="team">
-
       <h2>Consortium</h2>
 
       <p>
@@ -310,7 +298,6 @@
         </div>
 
       </div>
-
     </section>
 
     <section id="publications">
