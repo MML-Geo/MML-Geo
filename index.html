@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>MML-GEO | Mechanics-based Machine Learning for Scale Bridging in Geomechanics</title>
+
   <style>
     * {
       box-sizing: border-box;
@@ -21,10 +22,12 @@
       background-color: #ffffff;
     }
 
-    /* En-tête et navigation */
+    /* Header */
     header {
       background-color: #0A2540;
-      background-image: linear-gradient(rgba(10, 37, 64, 0.78), rgba(10, 37, 64, 0.78)), url("ANR0.png");
+      background-image:
+        linear-gradient(rgba(10, 37, 64, 0.78), rgba(10, 37, 64, 0.78)),
+        url("ANR0.png");
       background-size: contain;
       background-position: center;
       background-repeat: no-repeat;
@@ -69,9 +72,8 @@
       background-color: rgba(255, 255, 255, 0.15);
     }
 
-    /* Contenu principal */
     main {
-      max-width: 1000px;
+      max-width: 1100px;
       margin: 0 auto;
       padding: 20px;
     }
@@ -92,10 +94,17 @@
       margin-bottom: 20px;
     }
 
-    /* Grille et cartes pour l'équipe */
+    .objectives-list {
+      padding-left: 20px;
+    }
+
+    .objectives-list li {
+      margin-bottom: 10px;
+    }
+
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
       gap: 20px;
       margin-top: 25px;
     }
@@ -119,7 +128,10 @@
       font-size: 0.95rem;
     }
 
-    /* Pied de page */
+    .card strong {
+      color: #0A2540;
+    }
+
     footer {
       background-color: #0A2540;
       color: white;
@@ -130,141 +142,209 @@
     }
   </style>
 </head>
+
 <body>
 
-  <header id="home">
-    <h1>MML-GEO</h1>
-    <p class="subtitle">ANR PRC Project — Mechanics-based Machine Learning for Scale Bridging in Geomechanics</p>
-    <nav>
-      <ul>
-        <li><a href="#about">About</a></li>
-        <li><a href="#team">Team</a></li>
-        <li><a href="#publications">Publications</a></li>
-        <li><a href="#news">News</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
+<header id="home">
+  <h1>MML-GEO</h1>
+  <p class="subtitle">
+    ANR PRC Project — Mechanics-based Machine Learning for Scale Bridging in Geomechanics
+  </p>
 
-  <main>
-<section id="about">
-      <h2>About MML-GEO</h2>
-      <p>
-        Geomaterials such as granular materials, rocks, and concrete derive their macroscopic response from evolving microstructures. This makes their behavior difficult to predict with classical continuum models, which are computationally efficient but often rely on phenomenological parameters only inspired by the microstructure. Multiscale modelling and computational homogenization provide a principled alternative by coupling macroscale simulations with representative elementary volumes, as in FE² or FEM×DEM approaches. Their broader use, however, remains limited by the repeated solution of computationally expensive auxiliary problems and by the limited interpretability of the macro–micro relationship, which is typically reconstructed numerically at each time step.
-      </p>
-      <p>
-        <strong>MML-GEO</strong> addresses this bottleneck by combining constitutive laws formulation through stochastic homogenization with physics-informed machine learning. Its goal is to identify a compact and physically meaningful set of microstructural state variables governing the macroscopic behavior, and to build constitutive surrogates that are thermodynamically consistent, uncertainty-aware, and readily integrable into finite-element simulations for geotechnical analysis.
-      </p>
-      <p>Specifically, the project aims to:</p>
-      <ul class="objectives-list">
-        <li><strong>Microstructural representation:</strong> Identify compact internal variable representations of evolving geomaterial microstructures and determine when they are sufficient to predict constitutive behavior.</li>
-        <li><strong>Physics-informed surrogates:</strong> Develop thermodynamically consistent, uncertainty-aware, and computationally efficient data-driven constitutive models.</li>
-        <li><strong>Structural scale transfer:</strong> Transfer these surrogate models to large-scale structural simulations through stochastic homogenization and evaluate their performance on representative engineering demonstrators.</li>
-      </ul>
-      <p>
-        By combining data science with multiscale modeling, MML-GEO enables faster micro-to-macro simulations, robust uncertainty assessment, and practical validation on earthen dams and tunnels.
-      </p>
-    </section>
+  <nav>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#team">Team</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#news">News</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
 
-<section id="team">
-  <h2>Team & Institutions</h2>
+<main>
 
-  <div class="grid">
+  <section id="about">
+    <h2>About MML-GEO</h2>
 
-    <div class="card">
-      <h3>Laboratoire Navier (École nationale des ponts et chaussées, IP Paris, CNRS, Université Gustave Eiffel)
-         <p>
-        Coordinator</h3>
-      </p>
+    <p>
+      Geomaterials such as granular materials, rocks, and concrete derive
+      their macroscopic response from evolving microstructures. This makes
+      their behavior difficult to predict with classical continuum models,
+      which are computationally efficient but often rely on phenomenological
+      parameters only inspired by the microstructure.
+    </p>
 
-      <p>
-        Laboratoire Navier is internationally recognized for its research on
-        the mechanics and physics of geomaterials, multiscale modelling,
-        computational geomechanics and the assessment of the short- and
-        long-term behaviour of civil engineering structures.
-      </p>
+    <p>
+      Multiscale modelling and computational homogenization provide a principled
+      alternative by coupling macroscale simulations with representative
+      elementary volumes, as in FE² or FEM×DEM approaches. Their broader use,
+      however, remains limited by the repeated solution of computationally
+      expensive auxiliary problems and by the limited interpretability of the
+      macro–micro relationship.
+    </p>
 
-      <p>
-        <strong>Key researchers:</strong><br>
-        Lina-María Guayacán-Carrillo (Project Coordinator)<br>
-        Jean-Michel Pereira<br>
-        Mathias Lebihain
-      </p>
+    <p>
+      <strong>MML-GEO</strong> addresses this bottleneck by combining
+      constitutive laws formulation through stochastic homogenization with
+      physics-informed machine learning. The project aims to identify a compact
+      and physically meaningful set of microstructural state variables governing
+      macroscopic behavior and to build constitutive surrogates that are
+      thermodynamically consistent, uncertainty-aware and readily integrable
+      into finite-element simulations.
+    </p>
+
+    <p><strong>Project objectives:</strong></p>
+
+    <ul class="objectives-list">
+      <li>
+        <strong>Microstructural representation:</strong>
+        identify compact internal variable representations of evolving
+        geomaterial microstructures.
+      </li>
+
+      <li>
+        <strong>Physics-informed surrogates:</strong>
+        develop thermodynamically consistent, uncertainty-aware and
+        computationally efficient data-driven constitutive models.
+      </li>
+
+      <li>
+        <strong>Structural scale transfer:</strong>
+        transfer surrogate models to large-scale structural simulations
+        through stochastic homogenization and validate them on engineering
+        demonstrators.
+      </li>
+    </ul>
+
+    <p>
+      By combining data science with multiscale modelling, MML-GEO aims to
+      accelerate micro-to-macro simulations while improving uncertainty
+      quantification and predictive capabilities for geotechnical engineering.
+    </p>
+  </section>
+
+  <section id="team">
+
+    <h2>Team &amp; Institutions</h2>
+
+    <p>
+      MML-GEO brings together complementary expertise in geomechanics,
+      multiscale modelling, homogenization, hydro-mechanical processes,
+      computational mechanics and physics-informed machine learning.
+      The consortium combines internationally recognized research groups
+      to develop next-generation data-driven approaches for scale bridging
+      in geomaterials and geotechnical structures.
+    </p>
+
+    <div class="grid">
+
+      <div class="card">
+        <h3>Laboratoire Navier (Coordinator)</h3>
+
+        <p>
+          <strong>Institutions:</strong>
+          École nationale des ponts et chaussées, CNRS,
+          Université Gustave Eiffel
+        </p>
+
+        <p>
+          Laboratoire Navier is internationally recognized for its research
+          on the mechanics and physics of geomaterials, multiscale modelling,
+          computational geomechanics and the assessment of the short- and
+          long-term behavior of civil engineering structures.
+        </p>
+
+        <p>
+          <strong>Key researchers:</strong><br>
+          Lina-María Guayacán-Carrillo (Project Coordinator)<br>
+          Jean-Michel Pereira<br>
+          Mathias Lebihain
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>INRIA – TRIPOP Team</h3>
+
+        <p>
+          TRIPOP develops advanced methods for modelling, simulation and
+          control of non-smooth dynamical systems. The team has developed
+          strong expertise in physics-informed machine learning and
+          data-driven modelling for complex mechanical systems.
+        </p>
+
+        <p>
+          <strong>Key researchers:</strong><br>
+          Filippo Masi<br>
+          Vincent Acary
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>INRAE – RECOVER</h3>
+
+        <p>
+          RECOVER is recognized for its expertise in hydro-mechanical
+          instabilities, failure mechanisms of geomaterials, hydraulic
+          structures and risk assessment across multiple scales.
+        </p>
+
+        <p>
+          <strong>Key researcher:</strong><br>
+          Antoine Wautier
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>ENTPE – LTDS</h3>
+
+        <p>
+          LTDS conducts experimental and numerical research in geomaterials
+          and geomechanics, with emphasis on multi-physics and multiscale
+          modelling for sustainable infrastructures and underground
+          engineering.
+        </p>
+
+        <p>
+          <strong>Key researchers:</strong><br>
+          Benoît Pardoen<br>
+          Claude Boutin
+        </p>
+      </div>
+
     </div>
 
-    <div class="card">
-      <h3>INRIA – TRIPOP Team</h3>
-      <p>
-        TRIPOP develops advanced methods for modelling, simulation and control
-        of non-smooth dynamical systems. The team has developed strong expertise
-        in physics-informed machine learning and data-driven modelling, particularly
-        for complex mechanical systems.
-      </p>
+  </section>
 
-      <p>
-        <strong>Key researchers:</strong><br>
-        Filippo Masi<br>
-        Vincent Acary
-      </p>
-    </div>
+  <section id="publications">
+    <h2>Publications</h2>
+    <p>Publications and scientific outputs will be listed here.</p>
+  </section>
 
-    <div class="card">
-      <h3>INRAE – RECOVER</h3>
+  <section id="news">
+    <h2>News</h2>
+    <p>Project news, events and recruitment opportunities.</p>
+  </section>
 
-      <p>
-        RECOVER is recognized for its expertise in hydro-mechanical instabilities,
-        failure mechanisms of geomaterials, hydraulic structures and risk assessment.
-        Its research spans multiple scales, from grain-scale processes to
-        infrastructure-scale performance.
-      </p>
+  <section id="contact">
+    <h2>Contact</h2>
 
-      <p>
-        <strong>Key researcher:</strong><br>
-        Antoine Wautier
-      </p>
-    </div>
+    <p>
+      <strong>Laboratoire Navier</strong><br>
+      École nationale des ponts et chaussées<br>
+      Champs-sur-Marne, France
+    </p>
 
-    <div class="card">
-      <h3>ENTPE – LTDS</h3>
-      <p>
-        LTDS conducts experimental and numerical research in geomaterials and
-        geomechanics with a particular emphasis on multi-physics and multiscale
-        modelling for sustainable infrastructures and underground engineering.
-      </p>
+    <p>
+      Contact: lina-maria.guayacan-carrillo@enpc.fr
+    </p>
+  </section>
 
-      <p>
-        <strong>Key researchers:</strong><br>
-        Benoît Pardoen<br>
-        Claude Boutin
-      </p>
-    </div>
+</main>
 
-  </div>
-</section>
-
-    <section id="publications">
-      <h2>Publications</h2>
-      <p>Publications and scientific outputs will be listed here.</p>
-    </section>
-
-    <section id="news">
-      <h2>News</h2>
-      <p>Project news, events and recruitment opportunities.</p>
-    </section>
-
-    <section id="contact">
-      <h2>Contact</h2>
-      <p>
-        <strong>Laboratoire Navier</strong><br>
-        École nationale des ponts et chaussées<br>
-        Champs-sur-Marne, France
-      </p>
-    </section>
-  </main>
-
-  <footer>
-    © MML-GEO | ANR PRC Project
-  </footer>
+<footer>
+  © MML-GEO | ANR PRC Project
+</footer>
 
 </body>
 </html>
