@@ -23,16 +23,17 @@
       background-color: #ffffff;
     }
 
-    /* Header compact avec bannière en arrière-plan atténué */
+           /* Header compact avec bannière recentrée */
     header {
-      background-image: linear-gradient(rgba(10, 37, 64, 0.78), rgba(10, 37, 64, 0.8)), url('ANR0.png');
+      background-image: linear-gradient(rgba(10, 37, 64, 0.72), rgba(10, 37, 64, 0.72)), url('ANR0.png');
       background-size: cover;
-      background-position: center;
+      background-position: center 25%; /* <-- Ajustez ce pourcentage (0% = tout en haut, 50% = milieu, 100% = tout en bas) */
       background-repeat: no-repeat;
       color: white;
       text-align: center;
-      padding: 35px 20px;
+      padding: 45px 20px; /* Légèrement augmenté pour laisser respirer l'image */
     }
+
 
     header h1 {
       margin: 0 0 8px;
