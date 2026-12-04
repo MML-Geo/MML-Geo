@@ -7,6 +7,13 @@
   <title>MML-GEO | Mechanics-based Machine Learning for Scale Bridging in Geomechanics</title>
 
   <style>
+    :root {
+      --primary-color: #0A2540;
+      --text-color: #222222;
+      --bg-light: #f8fafc;
+      --border-color: #dbe3ec;
+    }
+
     * {
       box-sizing: border-box;
     }
@@ -18,22 +25,21 @@
     body {
       margin: 0;
       font-family: Arial, Helvetica, sans-serif;
-      color: #222;
+      color: var(--text-color);
       line-height: 1.6;
       background-color: #ffffff;
     }
 
-           /* Header compact avec bannière recentrée */
+    /* Header */
     header {
-      background-image: linear-gradient(rgba(10, 37, 64, 0.80), rgba(10, 37, 64, 0.80)), url('ANR0.png');
+      background-image: linear-gradient(rgba(10, 37, 64, 0.8), rgba(10, 37, 64, 0.8)), url('ANR0.png');
       background-size: cover;
-      background-position: center 25%; /* <-- Ajustez ce pourcentage (0% = tout en haut, 50% = milieu, 100% = tout en bas) */
+      background-position: center 25%;
       background-repeat: no-repeat;
-      color: white;
+      color: #ffffff;
       text-align: center;
-      padding: 45px 20px; /* Légèrement augmenté pour laisser respirer l'image */
+      padding: 45px 20px;
     }
-
 
     header h1 {
       margin: 0 0 8px;
@@ -61,22 +67,22 @@
     }
 
     nav a {
-      color: white;
+      color: #ffffff;
       text-decoration: none;
       font-weight: bold;
       padding: 6px 14px;
       border-radius: 4px;
-      transition: 0.2s;
+      transition: background 0.2s ease;
     }
 
     nav a:hover {
       background: rgba(255, 255, 255, 0.2);
     }
 
-    /* Main */
+    /* Main Layout */
     main {
       max-width: 1200px;
-      margin: auto;
+      margin: 0 auto;
       padding: 20px;
     }
 
@@ -90,19 +96,20 @@
     }
 
     h2 {
-      color: #0A2540;
+      color: var(--primary-color);
+      margin-top: 0;
       margin-bottom: 20px;
     }
 
-    .objectives-list {
+    .styled-list {
       padding-left: 20px;
     }
 
-    .objectives-list li {
-      margin-bottom: 10px;
+    .styled-list li {
+      margin-bottom: 12px;
     }
 
-    /* Team Grid */
+    /* Consortium Grid & Cards */
     .grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
@@ -111,21 +118,24 @@
     }
 
     .card {
-      background: #f8fafc;
-      border: 1px solid #dbe3ec;
-      border-left: 5px solid #0A2540;
+      background: var(--bg-light);
+      border: 1px solid var(--border-color);
+      border-left: 5px solid var(--primary-color);
       border-radius: 8px;
       padding: 24px;
-      transition: all 0.2s ease;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
     }
 
     .card:hover {
       transform: translateY(-3px);
-      box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
     }
 
     .card h3 {
-      color: #0A2540;
+      color: var(--primary-color);
       margin-top: 0;
     }
 
@@ -133,37 +143,32 @@
       margin: 10px 0;
     }
 
-    /* Logos consortium */
-.logo-row {
- display: flex;
- justify-content: center;
- align-items: center;
- flex-wrap: wrap;
- gap: 30px;
- margin-bottom: 35px;
-}
+    .card-logos {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-top: 16px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border-color);
+    }
 
-.logo-row img {
- height: 70px;
- width: auto;
- object-fit: contain;
- transition: transform 0.2s ease;
-}
-
-.logo-row img:hover {
- transform: scale(1.05);
-}
+    .card-logos img {
+      height: 45px;
+      width: auto;
+      object-fit: contain;
+    }
 
     /* Footer */
     footer {
-      background-color: #0A2540;
-      color: white;
+      background-color: var(--primary-color);
+      color: #ffffff;
       text-align: center;
       padding: 20px;
       margin-top: 40px;
     }
 
-    /* Mobile */
+    /* Responsive */
     @media (max-width: 768px) {
       .grid {
         grid-template-columns: 1fr;
@@ -180,7 +185,6 @@
 
   <header id="home">
     <h1>MML-GEO</h1>
-
     <p class="subtitle">
       ANR PRC Project — Mechanics-based Machine Learning for Scale Bridging in Geomechanics
     </p>
@@ -213,19 +217,15 @@
         efficiently to large-scale geotechnical simulations.
       </p>
 
-      <ul class="objectives-list">
+      <ul class="styled-list">
         <li>
           <strong>Microstructural representation:</strong>
-          identify compact internal variables describing evolving geomaterial
-          microstructures.
+          identify compact internal variables describing evolving geomaterial microstructures.
         </li>
-
         <li>
           <strong>Physics-informed surrogates:</strong>
-          develop thermodynamically consistent machine-learning constitutive
-          models.
+          develop thermodynamically consistent machine-learning constitutive models.
         </li>
-
         <li>
           <strong>Structural scale transfer:</strong>
           integrate surrogate models into engineering-scale simulations.
@@ -242,83 +242,80 @@
         and scientific machine learning.
       </p>
 
-
       <div class="grid">
 
-        <div class="card">
-          <h3>Laboratoire Navier (Coordinator)</h3>
+        <article class="card">
+          <div>
+            <h3>Laboratoire Navier (Coordinator)</h3>
+            <p>
+              Internationally recognized for computational geomechanics,
+              geomaterial behaviour and multiscale modelling.
+            </p>
+            <p>
+              <strong>Researchers:</strong><br>
+              Lina-María Guayacán-Carrillo<br>
+              Jean-Michel Pereira<br>
+              Mathias Lebihain
+            </p>
+          </div>
+          <div class="card-logos">
+            <img src="navier.png" alt="Laboratoire Navier">
+            <img src="enpc.png" alt="École nationale des ponts et chaussées">
+          </div>
+        </article>
 
-          <p>
-            Internationally recognized for computational geomechanics,
-            geomaterial behaviour and multiscale modelling.
-          </p>
+        <article class="card">
+          <div>
+            <h3>INRIA – TRIPOP Team</h3>
+            <p>
+              Expertise in data-driven modelling, machine learning,
+              constitutive modelling and non-smooth dynamical systems.
+            </p>
+            <p>
+              <strong>Researchers:</strong><br>
+              Filippo Masi<br>
+              Vincent Acary
+            </p>
+          </div>
+          <div class="card-logos">
+            <img src="Inria.jpg" alt="INRIA">
+          </div>
+        </article>
 
-          <p>
-            <strong>Researchers:</strong><br>
-            Lina-María Guayacán-Carrillo<br>
-            Jean-Michel Pereira<br>
-            Mathias Lebihain
-          </p>
-        </div>
-                <div class="team-logo">
-               <img src="navier.png" alt="Navier">
-            </div>
-     <div class="team-logo">
-                <img src="enpc.png" alt="Enpc">
-            </div>
-        
-        <div class="card">
-          <h3>INRIA – TRIPOP Team</h3>
+        <article class="card">
+          <div>
+            <h3>INRAE – RECOVER</h3>
+            <p>
+              Expertise in hydro-mechanical instabilities, geomaterial failure,
+              hydraulic structures and multiscale constitutive modelling.
+            </p>
+            <p>
+              <strong>Researcher:</strong><br>
+              Antoine Wautier
+            </p>
+          </div>
+          <div class="card-logos">
+            <img src="inrae.png" alt="INRAE">
+          </div>
+        </article>
 
-          <p>
-            Expertise in data-driven modelling, machine learning,
-            constitutive modelling and non-smooth dynamical systems.
-          </p>
-
-          <p>
-            <strong>Researchers:</strong><br>
-            Filippo Masi<br>
-            Vincent Acary
-          </p>
-        </div>
-        <div class="team-logo">
-       <img src="Inria.jpg" alt="INRIA">
-        </div>
-
-        <div class="card">
-          <h3>INRAE – RECOVER</h3>
-
-          <p>
-            Expertise in hydro-mechanical instabilities, geomaterial failure,
-            hydraulic structures and multiscale constitutive modelling.
-          </p>
-
-          <p>
-            <strong>Researcher:</strong><br>
-            Antoine Wautier
-          </p>
-        </div>
-         <div class="team-logo">
-       <img src="inrae.png" alt="INRAE">
-        </div>
-
-        <div class="card">
-          <h3>ENTPE – LTDS</h3>
-
-          <p>
-            Research on geomaterials, homogenization, multiscale mechanics
-            and sustainable underground infrastructures.
-          </p>
-
-          <p>
-            <strong>Researchers:</strong><br>
-            Benoît Pardoen<br>
-            Claude Boutin
-          </p>
-        </div>
-         <div class="team-logo">
-       <img src="entpe.png" alt="ENTPE">
-        </div>
+        <article class="card">
+          <div>
+            <h3>ENTPE – LTDS</h3>
+            <p>
+              Research on geomaterials, homogenization, multiscale mechanics
+              and sustainable underground infrastructures.
+            </p>
+            <p>
+              <strong>Researchers:</strong><br>
+              Benoît Pardoen<br>
+              Claude Boutin
+            </p>
+          </div>
+          <div class="card-logos">
+            <img src="entpe.png" alt="ENTPE">
+          </div>
+        </article>
 
       </div>
     </section>
@@ -330,41 +327,34 @@
 
     <section id="news">
       <h2>News</h2>
-      <p>Recruitment opportunities: Two research intership to start in Febreary 2027 and for a duration of 6 monhts. 
-              <ul class="Interships">
+      <p>
+        <strong>Recruitment opportunities:</strong> Two research internships starting in February 2027 for a duration of 6 months.
+      </p>
+      <ul class="styled-list">
         <li>
-          Research Internship – Multiscale modeling of the dam scale consequences of internal erosion by suffusion (contact: antoine.wautier@inrae.fr)
+          <strong>Research Internship:</strong> Multiscale modeling of the dam scale consequences of internal erosion by suffusion
+          (contact: <a href="mailto:antoine.wautier@inrae.fr">antoine.wautier@inrae.fr</a>)
         </li>
-
-             <li>
-          <strong>Research Internship – Research Internship – Preliminary Numerical Demonstrator for a Deep Tunnel in an Elastoplastic Medium (contact : lina.guayacan@enpc.fr) </p>
+        <li>
+          <strong>Research Internship:</strong> Preliminary Numerical Demonstrator for a Deep Tunnel in an Elastoplastic Medium
+          (contact: <a href="mailto:lina.guayacan@enpc.fr">lina.guayacan@enpc.fr</a>)
         </li>
       </ul>
-    
     </section>
 
     <section id="contact">
       <h2>Contact</h2>
-
       <p>
         <strong>Laboratoire Navier</strong><br>
-        École nationale des ponts et chaussées<br>
-        6-8 avenue Blaise Pascal<br>
-        77455 Champs-sur-Marne, France
-      </p>
-
-      <p>
-        <strong>Scientific Coordinator:</strong><br>
-        Lina-María Guayacán-Carrillo (lina.guayacan@enpc.fr)
+        École nationale des ponts et chaussées
       </p>
     </section>
 
   </main>
 
   <footer>
-    © MML-GEO | ANR PRC Project
+    <p>&copy; 2026 MML-GEO — ANR PRC Project. All rights reserved.</p>
   </footer>
 
 </body>
-
 </html>
