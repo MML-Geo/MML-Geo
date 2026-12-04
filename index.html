@@ -133,6 +133,27 @@
       margin: 10px 0;
     }
 
+    /* Logos consortium */
+.logo-row {
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ flex-wrap: wrap;
+ gap: 30px;
+ margin-bottom: 35px;
+}
+
+.logo-row img {
+ height: 70px;
+ width: auto;
+ object-fit: contain;
+ transition: transform 0.2s ease;
+}
+
+.logo-row img:hover {
+ transform: scale(1.05);
+}
+
     /* Footer */
     footer {
       background-color: #0A2540;
@@ -220,6 +241,15 @@
         homogenization, multiscale modelling, data-driven constitutive laws
         and scientific machine learning.
       </p>
+
+      <div class="logo-row">
+ <img src="navier.png" alt="Laboratoire Navier">
+ <img src="enpc.png" alt="ENPC">
+ <img src="inrae.png" alt="INRAE">
+ <img src="inria.png" alt="INRIA">
+ <img src="entpe.png" alt="ENTPE">
+</div>
+
 
       <div class="grid">
 
