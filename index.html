@@ -9,6 +9,7 @@
   <style>
     :root {
       --primary-color: #0A2540;
+      --accent-color: #1d4ed8;
       --text-color: #222222;
       --bg-light: #f8fafc;
       --border-color: #dbe3ec;
@@ -143,18 +144,31 @@
       margin: 10px 0;
     }
 
+    .researcher-link {
+      color: var(--primary-color);
+      text-decoration: none;
+      border-bottom: 1px dotted var(--primary-color);
+      transition: color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .researcher-link:hover {
+      color: var(--accent-color);
+      border-bottom: 1px solid var(--accent-color);
+    }
+
     .card-logos {
       display: flex;
       align-items: center;
       flex-wrap: wrap;
-      gap: 16px;
-      margin-top: 16px;
-      padding-top: 12px;
+      gap: 24px;
+      margin-top: 20px;
+      padding-top: 16px;
       border-top: 1px solid var(--border-color);
     }
 
     .card-logos img {
-      height: 45px;
+      height: 68px;
+      max-width: 180px;
       width: auto;
       object-fit: contain;
     }
@@ -253,9 +267,9 @@
             </p>
             <p>
               <strong>Researchers:</strong><br>
-              Lina-María Guayacán-Carrillo<br>
-              Jean-Michel Pereira<br>
-              Mathias Lebihain
+              <a class="researcher-link" href="https://navier-lab.fr" target="_blank" rel="noopener noreferrer">Lina-María Guayacán-Carrillo</a> (Project Coordinator)<br>
+              <a class="researcher-link" href="https://navier-lab.fr" target="_blank" rel="noopener noreferrer">Jean-Michel Pereira</a><br>
+              <a class="researcher-link" href="https://navier-lab.fr" target="_blank" rel="noopener noreferrer">Mathias Lebihain</a>
             </p>
           </div>
           <div class="card-logos">
@@ -273,8 +287,8 @@
             </p>
             <p>
               <strong>Researchers:</strong><br>
-              Filippo Masi<br>
-              Vincent Acary
+              <a class="researcher-link" href="https://github.io" target="_blank" rel="noopener noreferrer">Filippo Masi</a><br>
+              <a class="researcher-link" href="https://inrialpes.fr" target="_blank" rel="noopener noreferrer">Vincent Acary</a>
             </p>
           </div>
           <div class="card-logos">
@@ -291,7 +305,7 @@
             </p>
             <p>
               <strong>Researcher:</strong><br>
-              Antoine Wautier
+              <a class="researcher-link" href="https://inrae.fr" target="_blank" rel="noopener noreferrer">Antoine Wautier</a>
             </p>
           </div>
           <div class="card-logos">
@@ -308,8 +322,8 @@
             </p>
             <p>
               <strong>Researchers:</strong><br>
-              Benoît Pardoen<br>
-              Claude Boutin
+              <a class="researcher-link" href="https://entpe.fr" target="_blank" rel="noopener noreferrer">Benoît Pardoen</a><br>
+              <a class="researcher-link" href="https://entpe.fr" target="_blank" rel="noopener noreferrer">Claude Boutin</a>
             </p>
           </div>
           <div class="card-logos">
@@ -340,13 +354,15 @@
           (contact: <a href="mailto:lina.guayacan@enpc.fr">lina.guayacan@enpc.fr</a>)
         </li>
       </ul>
+
     </section>
 
     <section id="contact">
-      <h2>Contact</h2>
+      <h2>Contact : Lina-María Guayacán-Carrillo (Project Coordinator)</h2>
       <p>
         <strong>Laboratoire Navier</strong><br>
         École nationale des ponts et chaussées
+        lina.guayacan@enpc.fr
       </p>
     </section>
 
